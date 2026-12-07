@@ -1,18 +1,17 @@
-# Học kiếm tiền — công cụ làm video
+# Học kiếm tiền — phim POV
+
+Công cụ làm phim POV (góc nhìn thứ nhất) dạng dọc 9:16: mỗi phần khoảng 60 giây, cuối phần cho khán giả bình chọn A/B, phần sau đi theo lựa chọn được bình luận nhiều nhất.
 
 | Thư mục | Nội dung |
 |---|---|
-| `cong-cu/` | Công cụ dựng video dài 16:9 (giọng đọc + ảnh + phụ đề Whisper). Xem `cong-cu/HUONG-DAN.md`. |
-| `cong-cu/shorts/` | Shorts **bản tin IT** 9:16 hằng ngày: lấy tin RSS → Claude viết kịch bản → giọng AI VieNeu-TTS → dựng video → bot Telegram. Xem `cong-cu/shorts/HUONG-DAN.md`. |
-| `kich-ban/shorts-it/` | Cách làm nội dung và kịch bản 10 Shorts "DE 30 giây". |
+| `cong-cu/pov/` | Công cụ dựng phim. Xem `cong-cu/pov/HUONG-DAN.md`. |
 
 ## Cài lại trên máy mới
 
 ```bash
-cd cong-cu/shorts
+cd cong-cu/pov
 python3.12 -m venv .venv
-.venv/bin/pip install vieneu feedparser pillow requests fonttools google-api-python-client google-auth-oauthlib
-cp .env.example .env   # rồi điền TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+.venv/bin/pip install vieneu pillow numpy soundfile
 ```
 
-Cần thêm: `ffmpeg` (brew), lệnh `claude` (Claude Code) cho bot Telegram, macOS (dùng font Helvetica Neue có sẵn).
+Cần thêm: `ffmpeg` (brew) và macOS (dùng font Helvetica Neue có sẵn).

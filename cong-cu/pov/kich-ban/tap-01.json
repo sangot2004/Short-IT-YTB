@@ -1,0 +1,77 @@
+{
+  "ten": "Đêm Mất Điện",
+  "phan": 1,
+  "nhan_vat": {
+    "toi": {"giong": "Quốc Tuấn", "toc_do": 1.05, "mau": [240, 240, 245]},
+    "na":  {"giong": "Quỳnh Anh", "toc_do": 1.0, "hieu_ung": ["tre_con", "sau_cua"], "mau": [255, 170, 195], "nhan": "NA"},
+    "me":  {"giong": "Đoan Trang", "toc_do": 1.05, "hieu_ung": ["dien_thoai"], "mau": [140, 200, 255], "nhan": "MẸ"}
+  },
+  "canh": [
+    {
+      "noi": "23:04 · Khu tập thể",
+      "pin": 12,
+      "hinh": "First-person POV at night inside an old Hanoi collective apartment (khu tap the) living room during a power outage, pitch dark, only faint moonlight through iron window bars, a ceiling fan slowly stopping, vertical 9:16, cinematic, realistic, grainy, horror atmosphere",
+      "dong": [
+        {"am": "tat_dien"},
+        {"ai": "toi", "loi": "Mười một giờ đêm, cả khu tập thể mất điện."},
+        {"ai": "toi", "loi": "Mẹ trực ca đêm ở viện. Tôi đi học thêm về muộn, phòng con Na đóng cửa, chắc nó ngủ rồi."}
+      ]
+    },
+    {
+      "noi": "23:09 · Phòng khách",
+      "pin": 12,
+      "hinh": "First-person POV, holding a smartphone with flashlight on in a dark Vietnamese apartment living room, the beam lands on a closed wooden bedroom door with a calendar on the wall, vertical 9:16, realistic, grainy, horror",
+      "dong": [
+        {"ai": "toi", "loi": "Điện thoại còn mười hai phần trăm pin. Tôi tắt đèn pin cho đỡ tốn."},
+        {"nghi": 0.6},
+        {"ai": "na", "loi": "Anh ơi… anh vào ngủ với em đi. Tối quá."},
+        {"ai": "toi", "loi": "Ngủ đi Na, anh ngồi ngoài này."}
+      ]
+    },
+    {
+      "noi": "23:12 · Phòng khách",
+      "pin": 11,
+      "hinh": "First-person POV, a smartphone screen glowing in the dark showing an incoming call, the closed bedroom door blurred in the background, vertical 9:16, realistic, horror",
+      "dong": [
+        {"goi": "Mẹ"},
+        {"ai": "me", "loi": "Minh à? Mất điện con có sợ không?"},
+        {"ai": "toi", "loi": "Con không sao. Na ngủ rồi mẹ ạ."},
+        {"ai": "me", "loi": "Na nào? Chiều mẹ đón em vào viện chơi rồi mà. Nó đang nằm cạnh mẹ đây."},
+        {"nghi": 0.5},
+        {"am": "tim_dap", "chong": true}
+      ]
+    },
+    {
+      "noi": "23:13 · Phòng khách",
+      "pin": 10,
+      "hinh": "First-person POV in a dark apartment, the wooden bedroom door slowly creaking open a few centimeters, absolute darkness inside the gap, vertical 9:16, realistic, grainy, horror",
+      "dong": [
+        {"am": "cua_ket"},
+        {"ai": "toi", "loi": "Cửa phòng ngủ vừa hé ra thêm một chút."},
+        {"ai": "na", "loi": "Anh ơi… sao anh không vào?", "hieu_ung": ["tre_con", "rung_ron"]},
+        {"nghi": 0.4}
+      ]
+    },
+    {
+      "noi": "23:14 · Phòng khách",
+      "pin": 9,
+      "hinh": "First-person POV looking down at a locked iron front door of a Hanoi collective apartment, a padlock on the inside, an empty key hook on the wall, flashlight beam, vertical 9:16, realistic, horror",
+      "dong": [
+        {"ai": "toi", "loi": "Cửa ra hành lang khóa trái. Chùm chìa khóa thì tôi vứt trên giường… trong phòng ngủ."},
+        {"am": "go_cua"},
+        {"ai": "na", "loi": "Anh vào lấy chìa khóa đi. Em đợi anh.", "hieu_ung": ["tre_con", "rung_ron"]}
+      ]
+    }
+  ],
+  "binh_chon": {
+    "cau_hoi": "BẠN SẼ LÀM GÌ?",
+    "a": "Vào phòng lấy chìa khóa",
+    "b": "Trốn ra ban công gọi hàng xóm",
+    "loi_nhac": "Bình luận A hoặc B · Phần 2 đi theo lựa chọn nhiều nhất"
+  },
+  "dang": {
+    "tieu_de": "POV: Mất điện, em gái gọi bạn vào phòng… nhưng mẹ nói em đang ở viện | Phần 1 #shorts",
+    "mo_ta": "Đêm Mất Điện – Phần 1. Bạn chọn A hay B? Phần 2 sẽ đi theo lựa chọn được bình luận nhiều nhất.\n\nTruyện hư cấu. Hình ảnh và giọng đọc được tạo bằng AI (giọng: VieNeu-TTS).",
+    "hashtag": ["#pov", "#truyenma", "#kinhdi", "#shorts"]
+  }
+}

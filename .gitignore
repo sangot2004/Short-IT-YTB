@@ -9,11 +9,10 @@ __pycache__/
 *.pyc
 
 # File tạm, âm thanh, video, ảnh dựng ra
-cong-cu/shorts/tam/
-cong-cu/shorts/xuat/
-cong-cu/shorts/thu/*.wav
-cong-cu/shorts/tin/
-du-an/
+cong-cu/pov/tam/
+cong-cu/pov/xuat/
+cong-cu/pov/anh/
+cong-cu/pov/giong-mau/*.wav
 *.mp4
 *.wav
 *.mp3
